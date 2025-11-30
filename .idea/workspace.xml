@@ -21,6 +21,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;roti001&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/roti001/JavaScript_And_HTML__Assignment.git&quot;,
+    &quot;accountId&quot;: &quot;0f5f187e-d269-4269-b43e-9f41e9b34ddd&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
@@ -36,6 +48,7 @@
     &quot;Node.js.Module_01.js.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;D:/Python Project P2/JavaScript Assignment/Module_4(AJAX)&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
@@ -99,7 +112,7 @@
       <updated>1764459403789</updated>
       <workItem from="1764459405274" duration="599000" />
       <workItem from="1764460096047" duration="655000" />
-      <workItem from="1764513763166" duration="10093000" />
+      <workItem from="1764513763166" duration="10421000" />
     </task>
     <servers />
   </component>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <script src="8.js" defer></script>
+</head>
+<body>
+    <h1>Simple Calculator</h1>
+
+    <label for="num1">Number 1:</label>
+    <input type="number" id="num1"><br><br>
+
+    <label for="num2">Number 2:</label>
+    <input type="number" id="num2"><br><br>
+
+    <label for="operation">Operation:</label>
+    <select id="operation">
+        <option value="add">Add (+)</option>
+        <option value="sub">Subtract (-)</option>
+        <option value="multi">Multiply (×)</option>
+        <option value="div">Divide (÷)</option>
+    </select><br><br>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <p id="result">Result will appear here</p>
+</body>
+</html>
